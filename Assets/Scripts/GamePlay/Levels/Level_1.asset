@@ -19,6 +19,7 @@ MonoBehaviour:
     - prefab: {fileID: 2756581305445830021, guid: 548c118b5a56d9c4b8a0a61f41580d2b, type: 3}
       maxCount: 1
       currentCount: 1
-    - prefab: {fileID: 3206815002733146974, guid: efc2d87a99e39a04480a8aeabca3c387, type: 3}
+    - prefab: {fileID: 6200923232826080733, guid: 4372be0f40dea534b921cf3371ce6989, type: 3}
       maxCount: 1
-      currentCount: 0
+      currentCount: 1
+  hasPerkReward: 1

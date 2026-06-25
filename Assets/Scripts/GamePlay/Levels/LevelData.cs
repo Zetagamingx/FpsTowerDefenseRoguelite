@@ -23,6 +23,8 @@ public class LevelData : ScriptableObject
     public int levelNumber;
 
     public List<EnemyCategory> categories;
+
+    public bool hasPerkReward;
 }
 
 

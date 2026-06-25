@@ -12,6 +12,12 @@ public class BasicEnemyAttack : MonoBehaviour
     private bool isAttacking;
 
     private Transform currentTarget;
+    private Animator animator;
+
+    private void Awake()
+    {
+        animator = GetComponent<Animator>();
+    }
 
     void Update()
     {
@@ -41,6 +47,8 @@ public class BasicEnemyAttack : MonoBehaviour
     IEnumerator AttackRoutine()
     {
         isAttacking = true;
+
+        animator.SetTrigger("Attack");
 
         yield return new WaitForSeconds(attackDuration);
 

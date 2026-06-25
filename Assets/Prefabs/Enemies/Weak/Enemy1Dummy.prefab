@@ -20,7 +20,7 @@ GameObject:
   - component: {fileID: 2782737384534519092}
   - component: {fileID: 6431727474450203935}
   m_Layer: 0
-  m_Name: SkeletonSoldier
+  m_Name: Enemy1Dummy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

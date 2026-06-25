@@ -76,7 +76,7 @@ public class SpawnInNavMeshArea : MonoBehaviour
                 int index = Random.Range(0, validEnemies.Count);
                 EnemyEntry selected = validEnemies[index];
 
-                GameObject enemy = Instantiate(selected.prefab, hit.position + Vector3.up * 0.5f, Quaternion.identity);
+                GameObject enemy = Instantiate(selected.prefab, hit.position + Vector3.zero, Quaternion.identity);
 
                 LevelManager.Instance.RegisterSpawn();
 

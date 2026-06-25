@@ -10,7 +10,7 @@ public class LevelManager : MonoBehaviour
 
     private int totalEnemiesSpawned = 0;
     private int totalEnemiesKilled = 0;
-
+    private bool perkAvailable;
     public static LevelManager Instance { get; private set; }
 
     void Awake()
@@ -36,6 +36,7 @@ public class LevelManager : MonoBehaviour
     {
         LevelData level = levels[levelIndex];
 
+        perkAvailable = level.hasPerkReward;
         //  RESET COUNTS HERE
         foreach (var category in level.categories)
         {
@@ -56,7 +57,7 @@ public class LevelManager : MonoBehaviour
             }
         }
 
-        //Debug.Log($"Applied Level {levelIndex}");
+       
     }
 
     public void RegisterSpawn()
@@ -80,8 +81,11 @@ public class LevelManager : MonoBehaviour
     public void WaveComplete()
     {
         Debug.Log("Level Complete! Proceeding to next wave...");
-        //Time.timeScale = 0f; // pause game
+        Time.timeScale = 0f; // pause game
 
-        PerkManager.Instance.OfferPerks();
+        if (perkAvailable)
+        {
+            PerkOfferingManager.Instance.OfferPerks();
+        }
     }
 }
